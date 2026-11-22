@@ -1,10 +1,13 @@
-
 <h1 align="center">Khalid Ahmed Zeghari</h1>
 
 <h3 align="center">Independent Researcher in Arabic Literature and Heritage</h3>
 
 <p align="center">
   Classical Arabic Poetry | Literary History | Islamic Heritage | Manuscript Studies
+</p>
+
+<p align="center">
+  <a href="https://khalidahmedzeghari.github.io/mawsouat-khalid-zeghari/">Academic Encyclopedia</a>
 </p>
 
 ---
@@ -33,17 +36,19 @@ I am particularly interested in the relationship between literary heritage, hist
 
 ## Selected Research Publications
 
-**Accepted for publication:**
+**Published:**
 
-*طبقات المالكية بين التصنيف المذهبي والنقد الحديثي: دراسة منهجية في معايير ترتيب العلماء وحدود الإفادة من كتب الطبقات في تقويم الرواة.*
-
-Revue Marocaine de Publication des Recherches (RMPRS), Issue 22, October 2026.
+- *طبقات المالكية بين التصنيف المذهبي والنقد الحديثي: دراسة منهجية في معايير ترتيب العلماء وحدود الإفادة من كتب الطبقات في تقويم الرواة.* — [Revue Marocaine de Publication des Recherches (RMPRS), Issue 22, 30 October 2026](https://rmprs.com/index.php/rmprs/ar/article/view/528).
+- *التراث الأدبي المغربي: كيف نصل بين ذاكرة الماضي وأسئلة الحاضر؟* — [Press Tétouan, 19 October 2026](https://presstetouan.com/%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%A3%D8%AF%D8%A8%D9%8A-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-%D9%83%D9%8A%D9%81-%D9%86%D8%B5%D9%84-%D8%A8%D9%8A%D9%86-%D8%B0%D8%A7%D9%83%D8%B1/).
+- *الخبر الأدبي في التراث العربي: بين رواية الحدث وصناعة الذاكرة* — [Morocco Now, 19 October 2026](https://alaan.ma/?p=91429).
+- *تطوان، حاضرة الأدب والعلم: من الذاكرة الأندلسية إلى إشعاع الثقافة المغربية* — [Radio Tétouan, 18 October 2026](https://radiotetouan.ma/tetouan-literature-science-andalusian-memory/مختارات/).
 
 ## Academic Profiles
 
 - [ORCID](https://orcid.org/0009-0008-2122-9943)
 - [Humanities Commons](https://stemmedplus.profile.hcommons.org/members/khalidzeghari/)
 - [Academia.edu](https://independent.academia.edu/KhalidZeghari)
+- [LinkedIn](https://www.linkedin.com/in/khalid-ahmed-zeghari)
 
 ## Academic Philosophy
 
