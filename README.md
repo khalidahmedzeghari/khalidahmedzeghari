@@ -12,17 +12,19 @@
 
 ---
 
-## About Me
+## Academic Profile
 
-I am an independent researcher specializing in Arabic literature, classical poetry, literary history, and Islamic heritage.
+Khalid Ahmed Zeghari is an independent researcher in Arabic language, literature, and Islamic intellectual heritage. His work brings together literary history, hadith criticism, and the study of classical sources, with particular interests in scholarly biographical traditions, hadith-critical methods, and manuscript studies. His research has appeared in peer-reviewed Moroccan journals alongside his literary and cultural essays. His name is recorded in the Moroccan National Bibliography (2017 edition).
 
-My research interests include the study of Arabic literary traditions, critical approaches to classical texts, biographical literature, and the preservation and study of manuscripts.
+A 1999 graduate of the European Islamic Institute for Islamic Studies in Brussels, he studied with the hadith scholars Abū Uways Muḥammad ibn al-Amīn Būkhubza and al-Ḥasan ibn Muḥammad ibn al-Ṣiddīq al-Ghumārī.
 
-I am particularly interested in the relationship between literary heritage, historical criticism, and contemporary scholarly research.
+Affiliated since 22 November 2026 with Basaʾir Academy for the Qur’an and its Sciences in Ibrahimiyah, Sharqia, Egypt, under the direction of Shaykh ʿAbd al-Raḥmān Muḥammad ʿAlī Bayūmī, he is also a member of SOAS Library, University of London. He is pursuing research collaboration and visiting-scholar opportunities with Sorbonne Paris Nord University and the University of Edinburgh.
 
 ## Hadith Studies and Ijāzahs
 
-He holds both particular and general ijāzahs for the transmission of Ṣaḥīḥ Muslim through his teacher al-Ḥasan ibn Muḥammad ibn al-Ṣiddīq al-Ghumārī, from Muḥammad Yāsīn al-Fādānī al-Makkī. He also holds particular and general ijāzahs in the hadith works of Shaykh Abū Usāmah Waṣī Allāh ibn Muḥammad ʿAbbās ibn Aḥmad ʿAbbās al-Baybarābāhūjī al-Bastī al-Bardīshī.
+He holds both particular and general ijāzahs for the transmission of Ṣaḥīḥ Muslim through his teacher al-Ḥasan al-Ghumārī, from Abū al-Fayḍ ʿAlam al-Dīn Muḥammad Yāsīn ibn Muḥammad ʿĪsā al-Fādānī al-Makkī. He also received particular and general ijāzahs in the hadith works of the Mecca-based scholar Abū Usāmah Waṣī Allāh ibn Muḥammad ʿAbbās ibn Aḥmad ʿAbbās al-Baybarābāhūjī al-Bastī al-Bardīshī, in the tradition of hadith scholars.
+
+His other ijāzahs include Ṣaḥīḥ al-Bukhārī, the Qur’an and its readings, tajwīd, and Arabic language studies, including al-Jazariyya and al-Khaqaniyya through the academy of Shaykh ʿAbd al-Raḥmān Bayūmī in Sharqia, Egypt.
 
 [Scientific ijāzahs and chains of transmission](https://khalidahmedzegharitetouanisiteacade.wordpress.com/ijazat-asaneed/)
 
@@ -65,7 +67,7 @@ He holds both particular and general ijāzahs for the transmission of Ṣaḥī�
 
 ## Academic Philosophy
 
-My approach to research is grounded in textual accuracy, historical awareness, critical inquiry, and respect for the intellectual heritage of Arabic literature.
+His approach to research is grounded in textual accuracy, historical awareness, critical inquiry, and respect for the intellectual heritage of Arabic literature.
 
 ---
 
