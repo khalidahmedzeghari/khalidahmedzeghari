@@ -14,6 +14,8 @@
 
 ## Academic Profile
 
+Representative in France of the Arab Centre for Strategic and Political Studies.
+
 Khalid Ahmed Zeghari is an independent researcher in Arabic language, literature, and Islamic intellectual heritage. His work brings together literary history, hadith criticism, and the study of classical sources, with particular interests in scholarly biographical traditions, hadith-critical methods, and manuscript studies. His research has appeared in peer-reviewed Moroccan journals alongside his literary and cultural essays. His name is recorded in the Moroccan National Bibliography (2017 edition).
 
 A 1999 graduate of the European Islamic Institute for Islamic Studies in Brussels, he studied with the hadith scholars Abū Uways Muḥammad ibn al-Amīn Būkhubza and al-Ḥasan ibn Muḥammad ibn al-Ṣiddīq al-Ghumārī.
