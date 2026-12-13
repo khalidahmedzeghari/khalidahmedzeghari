@@ -14,7 +14,7 @@
 
 ## Academic Profile
 
-Peer reviewer for *Études littéraires*, Université Laval (Québec, Canada), designation communicated by telephone in December 2026.
+Peer reviewer for *Études littéraires*, Université Laval (Québec, Canada), since December 2026.
 
 Representative in France of the Arab Centre for Strategic and Political Studies.
 
