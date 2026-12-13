@@ -14,6 +14,8 @@
 
 ## Academic Profile
 
+Peer reviewer for *Études littéraires*, Université Laval (Québec, Canada), designation communicated by telephone in December 2026.
+
 Representative in France of the Arab Centre for Strategic and Political Studies.
 
 Khalid Ahmed Zeghari is an independent researcher in Arabic language, literature, and Islamic intellectual heritage. His work brings together literary history, hadith criticism, and the study of classical sources, with particular interests in scholarly biographical traditions, hadith-critical methods, and manuscript studies. His research has appeared in peer-reviewed Moroccan journals alongside his literary and cultural essays. His name is recorded in the Moroccan National Bibliography (2017 edition).
