@@ -1,14 +1,22 @@
-<h1 align="center">Khalid Ahmed Zeghari</h1>
-
-<h3 align="center">Independent Researcher in Arabic Literature and Heritage</h3>
-
+<h1 align="center">Khalid Ahmed Zeghari | خالد أحمد الزغاري</h1>
+<h3 align="center">Independent Researcher · Chercheur indépendant · باحث مستقل</h3>
+<p align="center">Arabic Literature · Islamic Heritage · Hadith Criticism · Manuscript Studies</p>
 <p align="center">
-  Classical Arabic Poetry | Literary History | Islamic Heritage | Manuscript Studies
+<a href="https://orcid.org/0009-0008-2122-9943"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-Researcher-568000?style=for-the-badge"></a>
+<a href="https://independent.academia.edu/KhalidZeghari"><img alt="Academia" src="https://img.shields.io/badge/Academia-Profile-41454A?style=for-the-badge"></a>
+<a href="https://www.linkedin.com/in/khalid-ahmed-zeghari"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Profile-0969DA?style=for-the-badge"></a>
+<a href="https://khalidahmedzeghari.github.io/mawsouat-khalid-zeghari/"><img alt="Academic Encyclopedia" src="https://img.shields.io/badge/Academic-Encyclopedia-76552B?style=for-the-badge"></a>
 </p>
 
-<p align="center">
-  <a href="https://khalidahmedzeghari.github.io/mawsouat-khalid-zeghari/">Academic Encyclopedia</a>
-</p>
+---
+
+## نبذة علمية | Présentation
+
+باحث مستقل في الأدب العربي والتراث الإسلامي، يهتم بالنقد الحديثي وتاريخ الأدب ودراسة المصادر التراثية وتحقيق النصوص.
+
+Chercheur indépendant en littérature arabe et patrimoine intellectuel islamique, spécialisé dans l’histoire littéraire, la critique du hadith et l’étude des textes classiques.
+
+**Research navigation:** [Academic profile](#academic-profile) · [Research projects](#research-projects) · [Publications](#selected-research-publications) · [Academic profiles](#academic-profiles)
 
 ---
 
